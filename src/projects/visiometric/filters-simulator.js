@@ -37,8 +37,12 @@
             es: 'Resuelve la dificultad de explicar y comparar en consulta óptica cómo actúan los filtros de lentes (luz azul, antirreflejo, fotocromáticos, polarizados) frente a diferentes condiciones lumínicas reales.',
             en: 'Solves the clinical challenge of demonstrating and comparing ophthalmic lens coatings (blue cut, anti-reflective, photochromic, polarized) under real-world lighting conditions.'
         },
-        github: 'https://github.com/visiometric-labs/filters-simulator',
-        demo: 'https://visiometric-labs.github.io/filters-simulator/',
+        github: null,
+        demo: 'https://visiometriclabs.jayzirtech.com/',
+        demoLabel: {
+            es: 'Visitar Landing Page',
+            en: 'Visit Landing Page'
+        },
         gallery: [
             {
                 src: './index_styles/assets/imgs/projects/filters-simulator-demo.png',
@@ -61,7 +65,7 @@
             { key: { es: 'Tasa de Refresco', en: 'Framerate' }, value: '60 FPS fluido en tiempo real' },
             { key: { es: 'Entornos de Prueba', en: 'Simulation Scenes' }, value: 'Oficina / Pantallas, Conducción Nocturna, Día Soleado' },
             { key: { es: 'Stack Técnico', en: 'Tech Stack' }, value: 'Vanilla JavaScript ES6+, CSS Glassmorphism, Zero External Bundles' },
-            { key: { es: 'Despliegue', en: 'Deployment' }, value: 'GitHub Pages (PWA Ready)' }
+            { key: { es: 'Despliegue', en: 'Deployment' }, value: 'Integrado en Visiometric Labs (Portal Comercial)' }
         ],
         stats: [
             { label: { es: 'Tasa de Refresco', en: 'Rendering Speed' }, value: '60 FPS' },

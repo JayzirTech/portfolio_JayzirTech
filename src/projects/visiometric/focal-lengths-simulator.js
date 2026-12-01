@@ -1,15 +1,15 @@
 /**
  * ==========================================================================
  * Visiometric Labs — Módulo 4: Simulador de Diseños y Distancias Focales
- * Monofocales • Bifocales • Progresivos (Multifocales) • Ocupacionales (WIP)
+ * Monofocales • Bifocales • Progresivos (Multifocales) • Ocupacionales
  * ==========================================================================
  */
 (function () {
     const focalLengthsSimulatorModule = {
         id: 'focal_lengths-simulator',
         suiteId: 'visiometric-suite',
-        version: 'v0.1.0-wip',
-        status: 'in-development',
+        version: 'v1.0.0',
+        status: 'completed',
         icon: '📐',
         title: {
             es: 'Módulo 4: Simulador de Diseños de Lente y Campos Visuales',
@@ -24,8 +24,8 @@
             en: 'Physics Simulation / Ophthalmic Optics'
         },
         badge: {
-            es: 'En Desarrollo / WIP',
-            en: 'In Development / WIP'
+            es: 'Concluido',
+            en: 'Completed'
         },
         theme: {
             accent: '#06b6d4',
@@ -38,8 +38,12 @@
             es: 'Elimina las dudas y temores más arraigados del paciente frente a la elección de su diseño de lentes: el costo del lente progresivo, el mareo por aberraciones laterales, el salto de imagen de los bifocales y las limitaciones de campo visual de los monofocales frente a pantallas y lectura.',
             en: 'Dismantles the greatest clinical hesitation in eyewear selection: progressive lens cost objections, lateral distortion fears, bifocal image jump disorientation, and single-vision depth limitations across digital screens and reading distances.'
         },
-        github: 'https://github.com/visiometric-labs/focal_lengths-simulator',
-        demo: 'https://visiometric-labs.github.io/focal_lengths-simulator/',
+        github: null,
+        demo: 'https://visiometriclabs.jayzirtech.com/',
+        demoLabel: {
+            es: 'Visitar Landing Page',
+            en: 'Visit Landing Page'
+        },
         gallery: [
             {
                 src: './index_styles/assets/imgs/projects/ocularis-simulation.png',
@@ -62,18 +66,18 @@
             { key: { es: 'Fenómenos Ópticos', en: 'Simulated Phenomena' }, value: 'Salto de imagen (Image Jump), Punto ciego intermedio y ancho de corredor' },
             { key: { es: 'Planos de Enfoque', en: 'Focal Planes' }, value: 'Lejos (> 5 m), Intermedio (60 cm - 1 m) y Cerca (35 - 40 cm)' },
             { key: { es: 'Gamas Progresivas', en: 'Progressive Tiers' }, value: 'Estándar (convencional), Digital Free-Form y Panorama Personalizado' },
-            { key: { es: 'Estado del Motor', en: 'Engine State' }, value: 'Fase 0 - Arquitectura y Planificación Conceptual (En Desarrollo Activo)' }
+            { key: { es: 'Estado del Motor', en: 'Engine State' }, value: 'Motor Óptico Concluido (Integrado en Visiometric Labs)' }
         ],
         stats: [
             { label: { es: 'Diseños Clínicos', en: 'Lens Designs' }, value: '4 Arquetipos' },
             { label: { es: 'Planos de Distancia', en: 'Focal Distances' }, value: '3 Planos' },
             { label: { es: 'Gamas Progresivas', en: 'Free-Form Tiers' }, value: '3 Niveles' },
-            { label: { es: 'Fase de Proyecto', en: 'Roadmap Stage' }, value: 'Fase 0 (WIP)' }
+            { label: { es: 'Fase de Proyecto', en: 'Roadmap Stage' }, value: 'Concluido (v1.0)' }
         ],
         tags: ['Optical Ray Physics', 'Minkwitz Theorem', 'Progressive Free-Form', 'Bifocals Image Jump', 'Occupational Optics', 'Marginal Astigmatism', 'Zero Dependencies'],
         overview: {
-            es: 'Optix™ (Simulador de Diseños de Lente y Campos Visuales) es el cuarto módulo de la suite Visiometric Labs, actualmente en desarrollo activo. Su objetivo es convertir el proceso de adaptación de lentes complejas (progresivos, bifocales y ocupacionales) en una experiencia gráfica intuitiva y pedagógica. El paciente puede experimentar en primera persona cómo cada diseño geométrico distribuye las zonas de enfoque y por qué invertir en tecnologías digitales Free-Form minimiza el astigmatismo periférico lateral y maximiza el confort en la oficina y la vida cotidiana.',
-            en: 'Optix™ (Lens Designs & Visual Fields Simulator) is the fourth module in the Visiometric Labs suite, currently under active development. Its mission is to transform complex optical lens dispensing into an intuitive visual journey. Patients interactively experience how distinct lens surface geometries distribute dioptric power, directly discovering why upgrading to digital Free-Form corridor architectures minimizes peripheral distortion and maximizes screen and reading comfort.'
+            es: 'Optix™ (Simulador de Diseños de Lente y Campos Visuales) es el cuarto módulo de la suite Visiometric Labs. Su objetivo es convertir el proceso de adaptación de lentes complejas (progresivos, bifocales y ocupacionales) en una experiencia gráfica intuitiva y pedagógica. El paciente puede experimentar en primera persona cómo cada diseño geométrico distribuye las zonas de enfoque y por qué invertir en tecnologías digitales Free-Form minimiza el astigmatismo periférico lateral y maximiza el confort en la oficina y la vida cotidiana.',
+            en: 'Optix™ (Lens Designs & Visual Fields Simulator) is the fourth module in the Visiometric Labs suite. Its mission is to transform complex optical lens dispensing into an intuitive visual journey. Patients interactively experience how distinct lens surface geometries distribute dioptric power, directly discovering why upgrading to digital Free-Form corridor architectures minimizes peripheral distortion and maximizes screen and reading comfort.'
         },
         problem: {
             title: {
@@ -186,8 +190,8 @@ export class ProgressiveCorridorSolver {
             }
         ],
         impact: {
-            es: 'Focal Lengths Simulator facilitará la comprensión y aceptación de lentes progresivas y ocupacionales, resolviendo las objeciones de costo y adaptación desde la primera consulta.',
-            en: 'Focal Lengths Simulator will streamline patient acceptance of progressive and occupational eyewear, resolving cost and adaptation friction right at the consultation desk.'
+            es: 'Optix™ facilita la comprensión y aceptación de lentes progresivas y ocupacionales, resolviendo las objeciones de costo y adaptación desde la primera consulta.',
+            en: 'Optix™ streamlines patient acceptance of progressive and occupational eyewear, resolving cost and adaptation friction right at the consultation desk.'
         }
     };
 

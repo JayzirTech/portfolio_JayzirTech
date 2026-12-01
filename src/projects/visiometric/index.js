@@ -5,7 +5,8 @@
  * 1. Simulador Visual de Patologías (Ocularis) - Concluido
  * 2. Simulador de Filtros Ópticos (Chromatis) - Concluido
  * 3. Simulador de Lentes Fotosensibles Transitions® (Luminix 3D) - Concluido
- * 4. Simulador de Diseños de Lente y Campos Visuales (Optix) - En Desarrollo
+ * 4. Simulador de Diseños de Lente y Campos Visuales (Optix) - Concluido
+ * Suite Global - En Desarrollo
  * ==========================================================================
  */
 (function () {
@@ -57,8 +58,12 @@
             es: 'Resuelve la brecha de comprensión en la salud visual entre el especialista y el paciente mediante una suite interactiva de simulación física, óptica clínica y gráficos 3D en tiempo real para optimizar la consulta y prescripción oftálmica.',
             en: 'Bridges the clinical communication gap in vision health between specialists and patients through an interactive physics simulation and real-time 3D optical suite engineered to elevate optometric consultations.'
         },
-        github: 'https://github.com/visiometric-labs',
-        demo: null,
+        github: null,
+        demo: 'https://visiometriclabs.jayzirtech.com/',
+        demoLabel: {
+            es: 'Visitar Landing Page',
+            en: 'Visit Landing Page'
+        },
         gallery: [
             {
                 src: './index_styles/assets/imgs/projects/ocularis-simulation.png',
@@ -105,8 +110,8 @@
         ],
         tags: ['Vanilla JavaScript', 'HTML5 Canvas 2D', 'Three.js', 'WebGL 3D', 'Snell Ray-Tracing', 'Spectral Filtering', 'Photochromic LERP', 'Minkwitz Corridors', 'Clinical UI/UX'],
         overview: {
-            es: 'Visiometric Labs es una suite completa de simulación física y tecnología visual diseñada para transformar la experiencia en la consulta optométrica y oftálmica. Desarrollada uniendo los principios del modelado de sistemas físicos, óptica geométrica y cálculo numérico con interfaces visuales de alto rendimiento, la suite integra cuatro motores complementarios: el Simulador Visual de Patologías (Ocularis: dedicado al modelado anatómico y defectos refractivos), el Simulador de Filtros Ópticos (Chromatis: tratamientos y protección espectral), el Simulador de Lentes Fotosensibles Transitions® (Luminix: probador facial 3D WebGL con extinción de deslumbramiento) y el Simulador de Diseños de Lente y Campos Visuales (Optix: geometría de monofocales, bifocales y progresivos, actualmente en desarrollo activo).',
-            en: 'Visiometric Labs is an end-to-end physics simulation and vision tech suite engineered to redefine clinical ophthalmic consultations. Combining physical systems modeling, geometric optics, and real-time numerical solvers with high-performance web graphics, the suite brings together four complementary engines: the Visual Pathology Simulator (Ocularis: anatomical refraction and dioptric lens modeling), the Optical Filters Simulator (Chromatis: coatings and spectral transmission), the Transitions® Photochromic Simulator (Luminix: 3D WebGL avatar try-on with solar glare extinction), and the Lens Designs Simulator (Optix: monofocal, bifocal, and progressive corridor geometry, currently in active development).'
+            es: 'Visiometric Labs es una suite completa de simulación física y tecnología visual diseñada para transformar la experiencia en la consulta optométrica y oftálmica. Desarrollada uniendo los principios del modelado de sistemas físicos, óptica geométrica y cálculo numérico con interfaces visuales de alto rendimiento, la suite integra cuatro motores clínicos concluidos: el Simulador Visual de Patologías (Ocularis: dedicado al modelado anatómico y defectos refractivos), el Simulador de Filtros Ópticos (Chromatis: tratamientos y protección espectral), el Simulador de Lentes Fotosensibles Transitions® (Luminix: probador facial 3D WebGL con extinción de deslumbramiento) y el Simulador de Diseños de Lente y Campos Visuales (Optix: geometría de monofocales, bifocales y progresivos). La plataforma comercial continúa en desarrollo e integración continua.',
+            en: 'Visiometric Labs is an end-to-end physics simulation and vision tech suite engineered to redefine clinical ophthalmic consultations. Combining physical systems modeling, geometric optics, and real-time numerical solvers with high-performance web graphics, the suite brings together four completed clinical engines: the Visual Pathology Simulator (Ocularis: anatomical refraction and dioptric lens modeling), the Optical Filters Simulator (Chromatis: coatings and spectral transmission), the Transitions® Photochromic Simulator (Luminix: 3D WebGL avatar try-on with solar glare extinction), and the Lens Designs Simulator (Optix: monofocal, bifocal, and progressive corridor geometry). The commercial platform continues under active suite-level development.'
         },
         problem: {
             title: {
@@ -151,8 +156,8 @@
                     en: 'Simulates the human eye as a convergent optical system, solving Snell paraxial ray tracing to demonstrate refractive errors (myopia, hyperopia, astigmatism) and corrective lenses in real time at 60 FPS.'
                 },
                 tags: ['Snell Ray-Tracing', 'Paraxial Optics', 'Sliders Dioptrías', 'HTML5 Canvas', '60 FPS'],
-                demo: 'https://visiometric-labs.github.io/refraction-simulator/',
-                github: 'https://github.com/visiometric-labs/refraction-simulator'
+                demo: null,
+                github: null
             },
             {
                 id: 'filters-simulator',
@@ -172,8 +177,8 @@
                     en: 'Interactive clinical simulator modeling the spectral transmission of lens coatings (415nm blue light cut, anti-glare parasitic reflection suppression, photochromic UV tinting, and Brewster polarized glare extinction).'
                 },
                 tags: ['Spectral Filtering', 'Canvas 2D', 'Anti-Glare Suppression', 'Photochromic LERP', 'Zero Dependencies'],
-                demo: 'https://visiometric-labs.github.io/filters-simulator/',
-                github: 'https://github.com/visiometric-labs/filters-simulator'
+                demo: null,
+                github: null
             },
             {
                 id: 'transitions-simulator',
@@ -193,13 +198,13 @@
                     en: 'Clinical Three.js platform featuring a real-time 3D face try-on avatar and first-person POV gaze kinematics. Simulates solar UV photochromic tint kinetics across Signature Gen S, XTRActive, and Style Mirrors lines.'
                 },
                 tags: ['Three.js', 'WebGL 3D', 'Photochromic LERP', 'Virtual Try-On', 'Gaze Biomechanics', 'Vite 6'],
-                demo: 'https://visiometric-labs.github.io/transitions-simulator/',
-                github: 'https://github.com/visiometric-labs/transitions-simulator'
+                demo: null,
+                github: null
             },
             {
                 id: 'focal_lengths-simulator',
                 route: '#/proyecto/visiometric-suite/focal_lengths-simulator',
-                status: 'in-development',
+                status: 'completed',
                 icon: '📐',
                 title: {
                     es: 'Módulo 4: Simulador de Diseños de Lente y Campos Visuales',
@@ -214,8 +219,8 @@
                     en: 'Optix™: Interactive clinical simulator modeling visual field zones for Single Vision, Bifocals (image jump), Progressive Free-Form lenses, and Occupational designs, demonstrating depth of field and lateral marginal astigmatism.'
                 },
                 tags: ['Optical Ray Physics', 'Minkwitz Corridors', 'Bifocals Image Jump', 'Progressive Free-Form', 'Occupational Optics'],
-                demo: 'https://visiometric-labs.github.io/focal_lengths-simulator/',
-                github: 'https://github.com/visiometric-labs/focal_lengths-simulator'
+                demo: null,
+                github: null
             }
         ],
         codeSnippet: {
@@ -228,7 +233,7 @@ export class VisiometricSuite {
             pathology: { name: 'Ocularis Refraction & Anatomy Engine', ready: true },
             filters: { name: 'Chromatis Spectral Coatings Engine', ready: true },
             photochromic3d: { name: 'Luminix Three.js 3D Try-On & Photochromic Engine', ready: true },
-            focalDesigns: { name: 'Focal Lengths & Minkwitz Corridor Solver', ready: false } // WIP
+            focalDesigns: { name: 'Optix Lens Designs & Minkwitz Corridor Solver', ready: true }
         };
     }
 
@@ -283,7 +288,7 @@ export class VisiometricSuite {
                 { step: '01. Diagnóstico Refractivo', desc: 'Módulo 1 (Ocularis): Selección de patología (miopía/hipermetropía/astigmatismo) y ajuste de potencia dióptrica en tiempo real.' },
                 { step: '02. Evaluación de Filtros y Recubrimientos', desc: 'Módulo 2 (Chromatis): Simulación interactiva de tratamientos (filtro azul, antirreflejo multicapa y polarizado).' },
                 { step: '03. Probador 3D & Lentes Fotosensibles', desc: 'Módulo 3 (Luminix): Visualización del avatar 3D en WebGL y modulación solar dinámica con tecnología Transitions®.' },
-                { step: '04. Campos Focales & Diseños de Lente', desc: 'Módulo 4 (Optix): Comparativa de campos de visión y aberración lateral entre monofocales, bifocales y progresivos (WIP).' },
+                { step: '04. Campos Focales & Diseños de Lente', desc: 'Módulo 4 (Optix): Comparativa de campos de visión y aberración lateral entre monofocales, bifocales y progresivos.' },
                 { step: '05. Convicción y Decisión Clínica', desc: 'El paciente experimenta de forma visual e inmediata la diferencia antes/después de sus nuevos lentes.' }
             ],
             keyDecisions: [
@@ -331,7 +336,6 @@ export class VisiometricSuite {
 
     if (typeof window !== 'undefined') {
         window.PROJECTS_DATA = window.PROJECTS_DATA || [];
-        visiometricSuite.demo = null;
         // Insert suite into projects data array
         window.PROJECTS_DATA.push(visiometricSuite);
     }

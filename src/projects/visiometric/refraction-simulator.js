@@ -37,8 +37,12 @@
             es: 'Elimina la barrera de comunicación entre el optómetra y el paciente, permitiendo visualizar de forma interactiva y comprensible por qué ven borroso y cómo sus lentes corregirán su visión.',
             en: 'Bridges the communication gap between eye-care specialists and patients by interactively showing why vision is blurred and exactly how corrective lenses restore sharp focus.'
         },
-        github: 'https://github.com/visiometric-labs/refraction-simulator',
-        demo: 'https://visiometric-labs.github.io/refraction-simulator/',
+        github: null,
+        demo: 'https://visiometriclabs.jayzirtech.com/',
+        demoLabel: {
+            es: 'Visitar Landing Page',
+            en: 'Visit Landing Page'
+        },
         gallery: [
             {
                 src: './index_styles/assets/imgs/projects/ocularis-simulation.png',

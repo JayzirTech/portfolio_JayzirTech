@@ -44,7 +44,7 @@ const TRANSLATIONS = {
                 module1: 'Módulo 1: Simulador Visual de Patologías',
                 module2: 'Módulo 2: Simulador de Filtros Ópticos',
                 module3: 'Módulo 3: Lentes Fotosensibles Transitions®',
-                module4: 'Módulo 4: Simulador de Diseños de Lente y Campos Visuales (WIP)',
+                module4: 'Módulo 4: Simulador de Diseños de Lente y Campos Visuales',
                 tocTitle: 'En esta página',
                 secOverview: '01. Visión General & Propósito',
                 secProblem: '02. El Problema & Dolor de Negocio',
@@ -164,7 +164,7 @@ const TRANSLATIONS = {
                 module1: 'Module 1: Visual Pathology Simulator',
                 module2: 'Module 2: Optical Filters Simulator',
                 module3: 'Module 3: Transitions® Photochromic Lenses',
-                module4: 'Module 4: Lens Designs & Visual Fields Simulator (WIP)',
+                module4: 'Module 4: Lens Designs & Visual Fields Simulator',
                 tocTitle: 'On this page',
                 secOverview: '01. Overview & Purpose',
                 secProblem: '02. Problem & Business Impact',
@@ -718,11 +718,7 @@ function renderProjectDetail(projectId, subProjectId) {
             activeSubId = subProjectId;
         } else {
             activeSubId = null;
-            project.demo = null; // Enforce no live demo button on suite overview
         }
-    }
-    if (project && (project.isSuite || project.id === 'visiometric-suite')) {
-        project.demo = null;
     }
 
     // Apply project theme palette dynamically
@@ -937,9 +933,9 @@ function renderProjectDetail(projectId, subProjectId) {
                             <span>${dict.projects.viewRepo}</span>
                             <span aria-hidden="true">↗</span>
                         </a>` : ''}
-                        ${(!isSuiteOverview && !project.isSuite && project.demo) ? `
-                        <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-primary" title="Live Demo Application">
-                            <span>⚡ ${dict.projects.viewLive}</span>
+                        ${project.demo ? `
+                        <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="doc-btn doc-btn-primary" title="${project.demoLabel ? project.demoLabel[lang] : 'Live Demo Application'}">
+                            <span>${project.demoLabel ? '🌐' : '⚡'} ${project.demoLabel ? project.demoLabel[lang] : dict.projects.viewLive}</span>
                             <span aria-hidden="true">↗</span>
                         </a>` : ''}
                     </div>

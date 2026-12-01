@@ -38,8 +38,12 @@
             es: 'Resuelve la barrera comercial y clínica más habitual en el mostrador óptico: el paciente no logra imaginar la velocidad de tintado de los lentes fotosensibles frente al sol ni cómo lucirá la montura en su rostro. Luminix™ combina simulación en primera persona (POV) con extinción de deslumbramiento solar y un probador facial 3D interactivo en Three.js / WebGL.',
             en: 'Overcomes the most stubborn barrier in ophthalmic dispensing: patients struggle to imagine real-time photochromic activation speeds and aesthetic facial appearance under changing UV sunlight. Luminix™ combines first-person POV solar glare extinction with a responsive WebGL 3D avatar virtual try-on engine.'
         },
-        github: 'https://github.com/visiometric-labs/transitions-simulator',
-        demo: 'https://visiometric-labs.github.io/transitions-simulator/',
+        github: null,
+        demo: 'https://visiometriclabs.jayzirtech.com/',
+        demoLabel: {
+            es: 'Visitar Landing Page',
+            en: 'Visit Landing Page'
+        },
         gallery: [
             {
                 src: './index_styles/assets/imgs/projects/transitions-simulator-preview.png',
