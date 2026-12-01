@@ -40,8 +40,8 @@
         github: null,
         demo: 'https://visiometriclabs.jayzirtech.com/',
         demoLabel: {
-            es: 'Visitar Landing Page',
-            en: 'Visit Landing Page'
+            es: 'Visitar Sitio Web',
+            en: 'Visit Website'
         },
         gallery: [
             {
