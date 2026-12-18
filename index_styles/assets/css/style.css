@@ -542,7 +542,8 @@ section {
   padding: 76px 24px;
   max-width: 1000px;
   margin: 0 auto;
-  scroll-margin-top: 72px;
+  /* Los enlaces del menú dejan el título justo bajo la barra: 84px menos el padding superior */
+  scroll-margin-top: 8px;
 }
 
 main h3,
@@ -1330,6 +1331,7 @@ footer {
   main,
   section {
     padding: 58px 20px;
+    scroll-margin-top: 26px;
   }
 }
 

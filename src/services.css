@@ -1,0 +1,21 @@
+.services-lead { max-width: 640px; margin: 0 0 1.5rem; font-size: 1.1rem; line-height: 1.7; color: var(--text-primary); }
+.services-cta { cursor: pointer; font-size: 1rem; animation: services-pulse 2.4s infinite; }
+@keyframes services-pulse { 0% { box-shadow: 0 0 0 0 var(--accent-border-strong); } 70% { box-shadow: 0 0 0 14px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.25rem; margin: 2.25rem 0; }
+.service-card { display: flex; flex-direction: column; gap: .7rem; padding: 1.6rem; text-align: left; background: var(--bg-surface); border: 1px solid var(--accent-border); border-radius: 14px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.service-card:hover, .service-card:focus-within { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 16px 36px var(--accent-glow); }
+.service-icon { font-size: 2rem; }
+.service-pain { margin: 0; font-size: 1.15rem; line-height: 1.4; color: var(--text-primary); }
+.service-name { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.service-card p { flex: 1; margin: 0; line-height: 1.6; opacity: .82; }
+.service-link { align-self: flex-start; padding: .55rem 1rem; font: inherit; font-weight: 600; cursor: pointer; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border-strong); border-radius: 8px; }
+.service-link:hover { color: var(--accent-contrast); background: var(--accent); }
+.services-closing { padding: 2rem 1.5rem; text-align: center; background: var(--accent-soft); border: 1px solid var(--accent-border-strong); border-radius: 16px; }
+.services-closing h4 { margin: 0 0 .6rem; font-size: 1.4rem; color: var(--text-primary); }
+.services-closing p { max-width: 560px; margin: 0 auto 1.4rem; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { .services-cta { animation: none; } .service-card { transition: none; } }
+@media (max-width: 480px) {
+    #mobileNav { gap: 2px; padding-left: 4px; padding-right: 4px; }
+    #mobileNav a { font-size: .6rem; letter-spacing: 0; padding-left: 2px; padding-right: 2px; margin: 0; white-space: nowrap; }
+    #Services h3::after { display: none; }
+}

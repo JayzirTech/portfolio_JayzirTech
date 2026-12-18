@@ -14,6 +14,7 @@ const TRANSLATIONS = {
             ctaContact: 'Contactar'
         },
         nav: {
+            services: 'Servicios',
             about: 'Sobre mí',
             projects: 'Proyectos',
             tech: 'Tecnologías',
@@ -139,6 +140,7 @@ const TRANSLATIONS = {
             ctaContact: 'Get in Touch'
         },
         nav: {
+            services: 'Services',
             about: 'About Me',
             projects: 'Projects',
             tech: 'Tech Stack',
@@ -1347,7 +1349,7 @@ function handleRouting() {
             if (route.section) {
                 const targetEl = document.getElementById(route.section);
                 if (targetEl) {
-                    const top = targetEl.getBoundingClientRect().top + window.pageYOffset - 72;
+                    const top = targetEl.getBoundingClientRect().top + window.pageYOffset - parseFloat(getComputedStyle(targetEl).scrollMarginTop);
                     window.scrollTo(0, top);
                 } else {
                     window.scrollTo(0, lastHomeScrollY || 0);
