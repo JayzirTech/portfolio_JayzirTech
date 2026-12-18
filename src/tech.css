@@ -1,0 +1,16 @@
+.tech-group-title { margin: 2rem 0 1rem; font-size: 1.05rem; color: var(--accent); text-align: left; }
+.tech-card { position: relative; display: flex; flex-direction: column; }
+.tech-card > .tech-item { flex: 1; width: 100%; }
+.tech-card.is-open { z-index: 30; }
+.tech-item .tech-logo-threejs { background: #fff; border-radius: 10px; padding: 5px; box-sizing: border-box; }
+.tech-popover { --shift: 0px; position: absolute; top: 100%; left: 50%; width: 250px; padding-top: 8px; transform: translateX(calc(-50% + var(--shift))); visibility: hidden; opacity: 0; transition: opacity .15s ease, visibility .15s; }
+.tech-card.is-open .tech-popover { visibility: visible; opacity: 1; }
+.tech-popover-box { padding: .85rem 1rem; text-align: left; background: var(--bg-secondary); border: 1px solid var(--accent-border-strong); border-radius: 10px; box-shadow: 0 12px 32px rgba(0, 0, 0, .35); color: var(--text-primary); font-size: .85rem; }
+.tech-projects { list-style: none; margin: .5rem 0 .6rem; padding: 0; }
+.tech-projects li { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; padding: .25rem 0; }
+.tech-projects a { color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+.tech-projects a:hover, .tech-site { color: var(--accent); }
+.tech-projects em { font-style: normal; font-size: .68rem; padding: .05rem .4rem; border: 1px solid var(--accent-border); border-radius: 99px; white-space: nowrap; opacity: .85; }
+.tech-projects .tag-real { color: var(--accent); }
+.tech-site { font-size: .78rem; }
+.tech-card > .tech-item::after { display: none; }

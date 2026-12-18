@@ -92,7 +92,7 @@ const TRANSLATIONS = {
         },
         tech: {
             title: 'Lenguajes y Tecnologías',
-            subtitle: 'Haz clic en cualquier tecnología para visitar su sitio oficial.'
+            subtitle: 'Pasa el mouse o toca una tecnología para ver en qué proyectos la usé.'
         },
         contact: {
             title: 'Contacto',
@@ -217,7 +217,7 @@ const TRANSLATIONS = {
         },
         tech: {
             title: 'Languages & Technologies',
-            subtitle: 'Click any technology to visit its official website.'
+            subtitle: 'Hover over or tap a technology to see which projects I used it in.'
         },
         contact: {
             title: 'Contact',
