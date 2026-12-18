@@ -4,12 +4,12 @@
 const TRANSLATIONS = {
     es: {
         meta: {
-            title: 'Jayzir Martinez | Ingeniero Backend & de Datos'
+            title: 'Jayzir Martinez | Desarrollador Full Stack en formación'
         },
         hero: {
             greeting: 'Hola, mi nombre es',
-            role: 'Ingeniero Backend & de Datos | Base en Mecatrónica',
-            tagline: 'Conectando la ingeniería de sistemas físicos con arquitecturas backend escalables, pipelines ETL automatizados y soluciones de datos.',
+            role: 'Ingeniero Mecatrónico | Desarrollador Full Stack en formación',
+            tagline: 'Construyo aplicaciones web con Angular y Python, con especial interés en backend y datos.',
             ctaProjects: 'Ver proyectos',
             ctaContact: 'Contactar'
         },
@@ -21,7 +21,7 @@ const TRANSLATIONS = {
         },
         about: {
             title: 'Sobre mí',
-            bio: '¡Hola! Soy <span>Jayzir Martinez</span>, <span>Ingeniero Mecatrónico</span> graduado de la Universidad de Barranquilla (IUB), especializado en <span>Arquitectura Backend e Ingeniería de Datos</span>. Formado a través de programas intensivos orientados a la industria en RIWI y SENA, uno la ingeniería de sistemas físicos con arquitecturas backend escalables, pipelines ETL automatizados y almacenes de datos analíticos.'
+            bio: '¡Hola! Soy <span>Jayzir Martinez</span>, <span>Ingeniero Mecatrónico</span> graduado de la Institución Universitaria de Barranquilla (IUB) y <span>desarrollador Full Stack en formación</span>, interesado en backend y datos. Me formo en RIWI y SENA, y uno mi base en sistemas físicos con el desarrollo de aplicaciones web.'
         },
         projects: {
             title: 'Proyectos Destacados',
@@ -74,6 +74,11 @@ const TRANSLATIONS = {
                 title: 'Visiometric Labs — Suite de Simulación Óptica',
                 desc: 'Resuelve la brecha de comprensión en la salud visual entre el especialista y el paciente mediante una suite interactiva de simulación física, óptica clínica y gráficos 3D en tiempo real para optimizar la consulta y prescripción oftálmica.'
             },
+            p4: {
+                category: 'Aplicación Web Full Stack',
+                title: 'MontuLens',
+                desc: 'Catálogo mayorista de monturas donde las ópticas consultan las referencias disponibles y piden su cotización, que se envía en PDF por WhatsApp.'
+            },
             p2: {
                 category: 'Ingeniería de Datos / Orquestación',
                 title: 'DataMart Analytical ETL Pipeline',
@@ -91,7 +96,7 @@ const TRANSLATIONS = {
         },
         contact: {
             title: 'Contacto',
-            subtitle: '¿Tienes un proyecto en mente, una vacante o deseas conversar sobre ingeniería de datos y backend? Envíame un mensaje directo.',
+            subtitle: '¿Tienes un proyecto en mente, una vacante o deseas conversar sobre desarrollo web, backend y datos? Envíame un mensaje directo.',
             nameLabel: 'Nombre',
             namePlaceholder: 'Tu nombre completo',
             emailInputLabel: 'Correo Electrónico',
@@ -124,12 +129,12 @@ const TRANSLATIONS = {
     },
     en: {
         meta: {
-            title: 'Jayzir Martinez | Backend & Data Engineer'
+            title: 'Jayzir Martinez | Full Stack Developer in training'
         },
         hero: {
             greeting: 'Hi, my name is',
-            role: 'Backend & Data Engineer | Mechatronics Background',
-            tagline: 'Bridging physical systems engineering with scalable backend architectures, automated ETL pipelines, and analytical data platforms.',
+            role: 'Mechatronics Engineer | Full Stack Developer in training',
+            tagline: 'I build web applications with Angular and Python, with a special interest in backend and data.',
             ctaProjects: 'View Projects',
             ctaContact: 'Get in Touch'
         },
@@ -141,7 +146,7 @@ const TRANSLATIONS = {
         },
         about: {
             title: 'About Me',
-            bio: "Hi! I'm <span>Jayzir Martinez</span>, a <span>Mechatronics Engineer</span> graduated from the Universidad de Barranquilla (IUB), specialized in <span>Backend Architecture & Data Engineering</span>. Trained through intensive industry programs at RIWI and SENA, I bridge physical systems engineering with scalable backend architectures, automated ETL pipelines, and analytical data warehouses."
+            bio: "Hi! I'm <span>Jayzir Martinez</span>, a <span>Mechatronics Engineer</span> graduated from the Institución Universitaria de Barranquilla (IUB) and a <span>Full Stack Developer in training</span>, interested in backend and data. I am training at RIWI and SENA, bringing my physical systems background into web application development."
         },
         projects: {
             title: 'Featured Projects',
@@ -194,6 +199,11 @@ const TRANSLATIONS = {
                 title: 'Visiometric Labs — Optical Simulation Suite',
                 desc: 'Bridges the clinical communication gap in vision health between specialists and patients through an interactive physics simulation and real-time 3D optical suite engineered to elevate optometric consultations.'
             },
+            p4: {
+                category: 'Full Stack Web Application',
+                title: 'MontuLens',
+                desc: 'Wholesale eyeglass-frame catalogue where opticians browse the available references and request a quote, delivered as a PDF over WhatsApp.'
+            },
             p2: {
                 category: 'Data Engineering / Orchestration',
                 title: 'DataMart Analytical ETL Pipeline',
@@ -211,7 +221,7 @@ const TRANSLATIONS = {
         },
         contact: {
             title: 'Contact',
-            subtitle: 'Have a project in mind, a job opportunity, or want to talk data engineering & backend architecture? Send me a direct message.',
+            subtitle: 'Have a project in mind, a job opportunity, or want to talk web development, backend and data? Send me a direct message.',
             nameLabel: 'Name',
             namePlaceholder: 'Your full name',
             emailInputLabel: 'Email Address',

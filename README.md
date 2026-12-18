@@ -1,7 +1,7 @@
 # Portfolio_JayzirTech 🚀
 
 > 🌐 **Live Website:** [https://jayzirtech.com](https://jayzirtech.com)  
-> **Personal Engineering & Developer Portfolio** showcasing the synergy between **Mechatronics Engineering**, **Backend Architecture**, and **Data Engineering**.
+> **Personal Engineering & Developer Portfolio** showcasing the synergy between **Mechatronics Engineering**, **Full Stack Development**, with a special interest in **Backend** and **Data**.
 
 ---
 
@@ -49,5 +49,5 @@ This portfolio features an interactive HTML5 Canvas background effect inspired b
 
 ## 👤 Author
 **Jayzir Martinez**  
-*Mechatronics Engineer | Backend & Data Engineer*  
+*Mechatronics Engineer | Full Stack Developer in training*  
 * [LinkedIn](https://www.linkedin.com/in/jayzir-martinez/) • [GitHub](https://github.com/JayzirTech)

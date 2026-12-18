@@ -31,7 +31,7 @@
             es: 'Resuelve la pérdida de trazabilidad en ventas online cuando productos y precios cambian o las transacciones llegan con días de retraso, garantizando reportes financieros exactos e inmutables.',
             en: 'Eliminates metric corruption in e-commerce when product prices change or order data arrives late, guaranteeing 100% accurate, tamper-proof financial reporting.'
         },
-        github: 'https://github.com/JayzirTech/mercado-nube-analytics-engine-',
+        github: 'https://github.com/JayzirTech-Riwi/mercado-nube-analytics-engine-',
         demo: null,
         specs: [
             { key: { es: 'Metodología', en: 'Methodology' }, value: 'Kimball Dimensional Modeling' },
